@@ -42,8 +42,8 @@ src/main/java/com/example/demo
 **Endpoint**
 POST /api/classify
 
-**Request Body (JSON)**
-```json
+Request Body (JSON)
+
 {
   "text": "I am very unhappy with the customer support service"
 }
@@ -52,7 +52,8 @@ Response (JSON)
   "category": "Complaint",
   "confidence": 0.85
 }
-Classification Logic
+
+## Classification Logic
 
 The service analyzes keywords in the input text.
 
